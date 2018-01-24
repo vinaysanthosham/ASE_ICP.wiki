@@ -1,7 +1,8 @@
-# Name : Vinay Santhosham
-# Class Id : 32 
-# Mail-id : vsvzw@mail.umkc.edu 
-# Professor : Yugyung Lee
+# Name       : Vinay Santhosham
+# Class Id   : 32 
+# Lab Id     : 7-2
+# Mail-id    : vsvzw@mail.umkc.edu 
+# Professor  : Yugyung Lee
 
 1) GitHub Desktop
 
