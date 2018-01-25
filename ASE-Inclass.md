@@ -14,7 +14,7 @@ Screenshot shows Installed GitHub on Desktop
 
 Screenshot shows account of GitHub on Remote
 
-![](https://github.com/vinaysanthosham/ASE_ICP/blob/master/Documentation/GitHub%20Remote.jpg)
+![](https://github.com/vinaysanthosham/ASE_ICP/blob/master/Documentation/GitHub%20Remote.jpg
 
 ### 3) Clone Repository to local
 
@@ -83,3 +83,14 @@ Screenshot shows installed Brackets with Extensions
 Screenshot shows Versions of Ionic, npm, Node in command prompt
 
 ![](https://github.com/vinaysanthosham/ASE_ICP/blob/master/Documentation/nodeIonicNpm%20versions.jpg) 
+
+
+My GitHub Link: [GitHub](https://github.com/vinaysanthosham/)
+
+My Wiki Link: [Wiki](https://github.com/vinaysanthosham/ASE_ICP/wiki/ASE-Inclass)
+
+My Technical Partner Details:
+
+GitHub Link: [GitHub](https://github.com/sirisha1206)
+
+My Wiki Link:[Wiki](https://github.com/sirisha1206/ASE_INCLASS/wiki/In-Class-Programming-1)
