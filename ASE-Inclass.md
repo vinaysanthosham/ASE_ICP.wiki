@@ -93,4 +93,4 @@ My Technical Partner Details:
 
 GitHub Link: [GitHub](https://github.com/sirisha1206)
 
-My Wiki Link:[Wiki](https://github.com/sirisha1206/ASE_INCLASS/wiki/In-Class-Programming-1)
+Wiki Link:[Wiki](https://github.com/sirisha1206/ASE_INCLASS/wiki/In-Class-Programming-1)
